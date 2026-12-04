@@ -1,0 +1,347 @@
+/* =========================================
+  05. HERO
+========================================= */
+
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: center;
+  position: relative;
+
+  padding-top: 130px;
+  padding-bottom: 100px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+.hero-pretitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.hero-name {
+  max-width: 100%;
+  font-size: clamp(3rem, 5.5vw, 5.5rem);
+  line-height: 0.99;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+  margin-bottom: 25px;
+  white-space: nowrap;
+}
+
+.hero-role {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  letter-spacing: 4px;
+  font-weight: 400;
+  color: var(--primary-color);
+  margin-bottom: 25px;
+}
+
+.hero-role span {
+  color: var(--text-secondary);
+}
+
+.hero-description {
+  max-width: 480px;
+  font-size: 0.96rem;
+  line-height: 1.9;
+  color: var(--text-secondary);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.button {
+  min-height: 48px;
+  padding: 0 22px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+
+  border-radius: var(--border-radius-sm);
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  transition: var(--transition-normal);
+}
+
+.button-primary {
+  background: var(--primary-color);
+  color: var(--bg-body);
+  border: 1px solid var(--primary-color);
+}
+
+.button-primary:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+  box-shadow: 0 0 25px var(--glow-color);
+  transform: translateY(-3px);
+}
+
+.button-specular {
+  --specular-fill: var(--primary-color);
+  --specular-x: 50%;
+  --specular-y: 0%;
+  --specular-intensity: 0.35;
+
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background-color: transparent;
+  background-image:
+    linear-gradient(var(--specular-fill), var(--specular-fill)),
+    radial-gradient(circle 72px at var(--specular-x) var(--specular-y),
+      rgba(255, 255, 255, var(--specular-intensity)),
+      rgba(255, 255, 255, 0) 72%);
+  background-origin: padding-box, border-box;
+  background-clip: padding-box, border-box;
+}
+
+.button-specular.is-specular-active {
+  --specular-intensity: 1;
+}
+
+.button-primary.button-specular:hover {
+  --specular-fill: var(--primary-hover);
+  border-color: transparent;
+}
+
+.button-outline {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-highlight);
+}
+
+.button-outline:hover {
+  background: var(--bg-elevated);
+  border-color: var(--primary-color);
+  transform: translateY(-3px);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: 70px;
+
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+}
+
+.meta-line {
+  width: 55px;
+  height: 1px;
+  background: var(--border-highlight);
+}
+
+
+/* =========================================
+  06. HERO GRAPHIC
+========================================= */
+
+.hero-visual {
+  min-height: 500px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  animation: hero-visual-float 6s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.orbital-system {
+  width: 360px;
+  height: 360px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(130, 155, 181, 0.24);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  width: 170px;
+  height: 170px;
+}
+
+.orbit-two {
+  width: 260px;
+  height: 260px;
+  border-style: dashed;
+  animation: rotate 35s linear infinite;
+}
+
+.orbit-three {
+  width: 340px;
+  height: 340px;
+  border-color: rgba(130, 155, 181, 0.12);
+  animation: rotate 50s linear infinite reverse;
+}
+
+.orbit-core {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: radial-gradient(circle,
+      var(--bg-elevated),
+      var(--bg-body));
+
+  border: 1px solid var(--border-highlight);
+
+  box-shadow:
+    0 0 50px rgba(130, 155, 181, 0.12),
+    inset 0 0 30px rgba(130, 155, 181, 0.08);
+}
+
+.orbit-core span {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.orbit-core span.brand-name {
+  font-size: 0.75rem;
+  letter-spacing: 0;
+}
+
+.orbit-core small {
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  color: var(--primary-color);
+  letter-spacing: 2px;
+}
+
+.orbit-node {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  box-shadow: 0 0 15px var(--primary-color);
+}
+
+.node-one {
+  top: 50px;
+  right: 85px;
+}
+
+.node-two {
+  bottom: 75px;
+  left: 30px;
+  background: var(--accent-color);
+  box-shadow: 0 0 15px var(--accent-color);
+}
+
+.node-three {
+  top: 175px;
+  right: 7px;
+  width: 6px;
+  height: 6px;
+}
+
+.visual-label,
+.visual-coordinates {
+  position: absolute;
+  display: flex;
+  gap: 18px;
+
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+.visual-label-top {
+  top: 20px;
+  right: 5px;
+}
+
+.visual-label-bottom {
+  bottom: 20px;
+  left: 15px;
+  width: calc(100% - 30px);
+  justify-content: space-between;
+  border-top: 1px solid var(--border-color);
+  padding-top: 14px;
+}
+
+.label-value {
+  color: var(--accent-color);
+}
+
+.visual-coordinates {
+  bottom: 75px;
+  right: 0;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.55rem;
+}
+
+.visual-cross {
+  position: absolute;
+  color: var(--primary-color);
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  opacity: 0.5;
+}
+
+.cross-one {
+  top: 90px;
+  left: 35px;
+}
+
+.cross-two {
+  bottom: 110px;
+  right: 30px;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+}
+
+.scroll-indicator i {
+  color: var(--primary-color);
+  animation: scrollMove 1.5s ease-in-out infinite;
+}
+
+

@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portafolio profesional de Keury Rosario, Frontend Developer.">
-  <meta name="author" content="Keury Rosario">
+  <meta name="description" content="Portafolio personal de KR3UROSS, estudiante de término de secundaria y programador senior en Santo Domingo, República Dominicana.">
+  <meta name="author" content="KR3UROSS">
 
-  <title>Keury Rosario | Frontend Developer</title>
+  <title>KR3UROSS | Programador Senior</title>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,6 +25,8 @@
       savedTheme === 'light' ? 'light' : 'dark'
     );
   </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -41,7 +43,7 @@
     <nav class="nav-container">
 
       <a href="#home" class="logo">
-        KR<span>.</span>
+        KIRR
       </a>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
@@ -53,7 +55,7 @@
         <li><a href="#about" class="nav-link">Sobre mí</a></li>
         <li><a href="#skills" class="nav-link">Habilidades</a></li>
         <li><a href="#projects" class="nav-link">Proyectos</a></li>
-        <li><a href="#experience" class="nav-link">Experiencia</a></li>
+        <li><a href="#experience" class="nav-link">Formación</a></li>
         <li><a href="#contact" class="nav-link">Contacto</a></li>
       </ul>
 
@@ -63,6 +65,12 @@
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar a tema claro"
           aria-pressed="false" title="Cambiar tema">
           <i id="theme-icon" class="fa-solid fa-sun"></i>
+        </button>
+
+        <button id="audio-toggle" class="audio-toggle" type="button"
+          aria-label="Activar música ambiental" aria-pressed="false" title="Activar música ambiental">
+          <i class="fa-solid fa-volume-xmark" aria-hidden="true"></i>
+          <span class="audio-toggle-label">MÚSICA OFF</span>
         </button>
 
 
@@ -85,30 +93,21 @@
 
       <div class="hero-content">
 
-        <div class="eyebrow">
-          <span class="status-dot"></span>
-          <span>PORTAFOLIO PERSONAL / 2026</span>
-        </div>
-
         <p class="hero-pretitle">Hola, soy</p>
 
-        <h1>
-          Keury<br>
-          <span class="gradient-text">Rosario.</span>
-        </h1>
+        <h1 class="hero-name"><span class="gradient-text">KR3UROSS</span></h1>
 
         <h2 class="hero-role">
-          Desarrollador <span>FrontEnd</span>
+          Programador <span>Senior</span>
         </h2>
 
         <p class="hero-description">
-          Desarrollo experiencias digitales modernas,
-          interfaces intuitivas y soluciones web que
-          combinan funcionalidad, diseño y tecnología.
+          Soy estudiante de término de secundaria y programador senior.
+          Busco ampliar mis horizontes en el área de la programación.
         </p>
 
         <div class="hero-actions">
-          <a href="#projects" class="button button-primary">
+          <a href="#projects" class="button button-primary button-specular">
             Explorar proyectos
             <i class="fa-solid fa-arrow-right"></i>
           </a>
@@ -119,9 +118,8 @@
         </div>
 
         <div class="hero-meta">
-          <span>01 / 06</span>
           <span class="meta-line"></span>
-          <span>DESARROLLADOR FRONTEND</span>
+          <span>SANTO DOMINGO, REPÚBLICA DOMINICANA</span>
         </div>
 
       </div>
@@ -131,8 +129,8 @@
       <div class="hero-visual">
 
         <div class="visual-label visual-label-top">
-          <span>SYS.STATUS</span>
-          <span class="label-value">ONLINE</span>
+          <span>ÁREA</span>
+          <span class="label-value">INFORMÁTICA</span>
         </div>
 
         <div class="orbital-system">
@@ -142,8 +140,8 @@
           <div class="orbit orbit-three"></div>
 
           <div class="orbit-core">
-            <span>KR</span>
-            <small>DEV / 001</small>
+            <span class="brand-name">KIRR</span>
+            <small>PROGRAMACIÓN</small>
           </div>
 
           <div class="orbit-node node-one"></div>
@@ -153,13 +151,13 @@
         </div>
 
         <div class="visual-coordinates">
-          <span>LAT. 18.4861° N</span>
-          <span>LONG. 69.9312° W</span>
+          <span>SANTO DOMINGO</span>
+          <span>REPÚBLICA DOMINICANA</span>
         </div>
 
         <div class="visual-label visual-label-bottom">
-          <span>CREATIVE SYSTEMS</span>
-          <span>V.01</span>
+          <span>PORTAFOLIO PERSONAL</span>
+          <span>KIRR</span>
         </div>
 
         <div class="visual-cross cross-one">+</div>
@@ -179,36 +177,35 @@
     <section class="section about-section" id="about">
 
       <div class="section-heading reveal">
-        <span class="section-index">01 / SOBRE MÍ</span>
+        <span class="section-index">SOBRE MÍ</span>
         <h2>Más allá del <span>código.</span></h2>
       </div>
 
       <div class="about-grid">
 
         <div class="about-main reveal">
-          <span class="small-label">01. MI ENFOQUE</span>
+          <span class="small-label">MI ENFOQUE</span>
 
           <h3>
-            Transformando ideas en
-            <span class="gradient-text">experiencias digitales.</span>
+            Estudiante de informática y
+            <span class="gradient-text">programador senior.</span>
           </h3>
 
           <p>
-            Soy Keury Rosario, desarrollador frontend
-            enfocado en construir experiencias web
-            funcionales, atractivas y adaptables.
+            Soy KR3UROSS, estudiante de término de secundaria en el
+            Politécnico Profesor Víctor Pascual Agüero, en el área de
+            Informática y Manejo de Equipos Informáticos.
           </p>
 
           <p>
-            Me interesa comprender cómo funciona la
-            tecnología, resolver problemas y crear
-            productos digitales que ofrezcan una
-            experiencia clara y agradable.
+            También me identifico como programador senior y busco ampliar
+            mis horizontes en el área de la programación.
           </p>
 
           <p>
-            Mi enfoque combina aprendizaje constante,
-            pensamiento lógico y atención al detalle.
+            Me interesan el desarrollo web, la creación y el mantenimiento
+            de bases de datos, la administración de redes sociales y Excel
+            a nivel intermedio.
           </p>
         </div>
 
@@ -216,21 +213,21 @@
         <div class="about-side reveal">
 
           <div class="info-card">
-            <span class="small-label">DISCIPLINA</span>
+            <span class="small-label">ÁREA</span>
             <h4>Desarrollo web</h4>
-            <p>Diseño, desarrollo y optimización de interfaces.</p>
+            <p>Creación de sitios y herramientas web.</p>
           </div>
 
           <div class="info-card">
-            <span class="small-label">FILOSOFÍA</span>
-            <h4>Menos ruido. Más intención.</h4>
-            <p>Código limpio, diseño funcional y soluciones prácticas.</p>
+            <span class="small-label">BASES DE DATOS</span>
+            <h4>Creación y mantenimiento</h4>
+            <p>Experiencia práctica con C# y SQL en un proyecto personal.</p>
           </div>
 
           <div class="info-card">
             <span class="small-label">UBICACIÓN</span>
-            <h4>República Dominicana</h4>
-            <p>Disponible para proyectos y colaboraciones.</p>
+            <h4>Santo Domingo</h4>
+            <p>República Dominicana.</p>
           </div>
 
         </div>
@@ -239,9 +236,10 @@
 
       <div class="about-footer">
         <span>CREATIVIDAD</span>
-        <span>PRESICIÓN</span>
-        <span>APRENDIZAJE CONTINUO</span>
-        <span>TÉCNOLOGIA</span>
+        <span>ADAPTABILIDAD</span>
+        <span>APRENDIZAJE RÁPIDO</span>
+        <span>TRABAJO EN EQUIPO</span>
+        <span>PENSAMIENTO CRÍTICO</span>
       </div>
 
     </section>
@@ -251,9 +249,9 @@
     <section class="section skills-section" id="skills">
 
       <div class="section-heading reveal">
-        <span class="section-index">02 / COMPATIBILIDADES</span>
-        <h2>Herramientas para <span>crear.</span></h2>
-        <p>Las tecnologías y habilidades que forman parte de mi desarrollo profesional.</p>
+        <span class="section-index">HABILIDADES</span>
+        <h2>Habilidades y <span>herramientas.</span></h2>
+        <p>Conocimientos y habilidades que utilizo en mis proyectos y estudios.</p>
       </div>
 
 
@@ -261,71 +259,64 @@
 
         <div class="skill-card reveal">
           <div class="skill-card-header">
-            <span class="skill-number">01</span>
             <i class="fa-solid fa-code"></i>
           </div>
 
-          <h3>Frontend</h3>
-          <p>Construcción de interfaces y experiencias web.</p>
+          <h3>Desarrollo web</h3>
+          <p>Creación de páginas y herramientas web.</p>
 
           <div class="skill-tags">
-            <span>HTML5</span>
-            <span>CSS3</span>
+            <span>HTML</span>
+            <span>CSS</span>
             <span>JavaScript</span>
-            <span>DISEÑO RESPONSIVO</span>
           </div>
         </div>
 
 
         <div class="skill-card reveal">
           <div class="skill-card-header">
-            <span class="skill-number">02</span>
             <i class="fa-solid fa-layer-group"></i>
           </div>
 
-          <h3>Frameworks</h3>
-          <p>Herramientas para desarrollar aplicaciones modernas.</p>
+          <h3>Bases de datos y programación</h3>
+          <p>Creación y mantenimiento de bases de datos.</p>
 
           <div class="skill-tags">
-            <span>Bootstrap</span>
-            <span>React</span>
-            <span>Tailwind CSS</span>
+            <span>C#</span>
+            <span>SQL</span>
           </div>
         </div>
 
 
         <div class="skill-card reveal">
           <div class="skill-card-header">
-            <span class="skill-number">03</span>
             <i class="fa-solid fa-terminal"></i>
           </div>
 
-          <h3>Herramientas</h3>
-          <p>Entornos y recursos para trabajar eficientemente.</p>
+          <h3>Herramientas digitales</h3>
+          <p>Administración de redes sociales y manejo de hojas de cálculo.</p>
 
           <div class="skill-tags">
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>VS Code</span>
-            <span>Figma</span>
+            <span>Excel intermedio</span>
+            <span>Redes sociales</span>
           </div>
         </div>
 
 
         <div class="skill-card reveal">
           <div class="skill-card-header">
-            <span class="skill-number">04</span>
             <i class="fa-solid fa-brain"></i>
           </div>
 
-          <h3>Profesionales</h3>
-          <p>Competencias para resolver problemas y colaborar.</p>
+          <h3>Habilidades personales</h3>
+          <p>Fortalezas que aporto al aprendizaje y al trabajo en equipo.</p>
 
           <div class="skill-tags">
-            <span>Resolución de problemas</span>
-            <span>Comunicación</span>
+            <span>Creatividad</span>
             <span>Adaptabilidad</span>
-            <span>Aprendizaje continuo</span>
+            <span>Aprendizaje rápido</span>
+            <span>Trabajo en equipo</span>
+            <span>Pensamiento crítico</span>
           </div>
         </div>
 
@@ -338,40 +329,54 @@
     <section class="section projects-section" id="projects">
 
       <div class="section-heading reveal">
-        <span class="section-index">03 / PROYECTOS SELECCIONADOS</span>
+        <span class="section-index">PROYECTOS</span>
         <h2>Proyectos <span>seleccionados.</span></h2>
-        <p>Una muestra de soluciones digitales y conceptos de desarrollo web.</p>
+        <p>Proyectos personales desarrollados con distintas tecnologías.</p>
       </div>
 
 
       <div class="projects-grid">
 
-        <!-- Project 1 -->
         <article class="project-card reveal">
 
           <div class="project-image">
-            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=1000&q=85"
-              alt="Interfaz conceptual de plataforma digital" loading="lazy">
-
-            <span class="project-category">01 / DISEÑO WEB</span>
-
-            <a href="#" class="project-preview" aria-label="Ver proyecto">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
+            <img src="https://i.postimg.cc/66nQwJ2r/image.png"
+              alt="Captura del sistema de administración KIRR Furniture">
+            <span class="project-category">SISTEMA DE ADMINISTRACIÓN</span>
           </div>
 
           <div class="project-content">
 
-            <div class="project-topline">
-              <span>2026</span>
-              <span>01</span>
-            </div>
-
-            <h3>KIRR Studio</h3>
+            <h3>KIRR Forniture</h3>
 
             <p>
-              Sitio web conceptual para un estudio creativo,
-              con una interfaz moderna y una navegación intuitiva.
+              Sistema de administración para una tienda de muebles para el
+              hogar, con una base de datos funcional.
+            </p>
+
+            <div class="project-technologies">
+              <span>C#</span>
+              <span>SQL</span>
+            </div>
+
+          </div>
+        </article>
+
+
+        <article class="project-card reveal">
+
+          <div class="project-image">
+            <img src="https://i.postimg.cc/h4ySbDd6/image.png"
+              alt="Captura de la calculadora personal KIRR Calculador">
+            <span class="project-category">HERRAMIENTA PERSONAL</span>
+          </div>
+
+          <div class="project-content">
+
+            <h3>KIRR Calculador</h3>
+
+            <p>
+              Calculadora de uso personal desarrollada con tecnologías web.
             </p>
 
             <div class="project-technologies">
@@ -380,114 +385,9 @@
               <span>JavaScript</span>
             </div>
 
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noopener noreferrer">
-                Ver proyecto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-
-              <a href="#" target="_blank" rel="noopener noreferrer">
-                Código fuente <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-
           </div>
         </article>
 
-
-        <!-- Project 2 -->
-        <article class="project-card reveal">
-
-          <div class="project-image">
-            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&q=85"
-              alt="Panel de análisis y estadísticas digitales" loading="lazy">
-
-            <span class="project-category">02 / GESTIÓN / DASHBOARD</span>
-
-            <a href="#" class="project-preview" aria-label="Ver proyecto">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-topline">
-              <span>2026</span>
-              <span>02</span>
-            </div>
-
-            <h3>KIRR Analytics</h3>
-
-            <p>
-              Dashboard administrativo para visualizar
-              información, estadísticas y métricas de negocio.
-            </p>
-
-            <div class="project-technologies">
-              <span>JavaScript</span>
-              <span>Bootstrap</span>
-              <span>Charts</span>
-            </div>
-
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noopener noreferrer">
-                Ver proyecto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-
-              <a href="#" target="_blank" rel="noopener noreferrer">
-                Código fuente <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- Project 3 -->
-        <article class="project-card reveal">
-
-          <div class="project-image">
-            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1000&q=85"
-              alt="Concepto de interfaz de comercio electrónico" loading="lazy">
-
-            <span class="project-category">03 / COMERCIO DIGITAL</span>
-
-            <a href="#" class="project-preview" aria-label="Ver proyecto">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-topline">
-              <span>2026</span>
-              <span>03</span>
-            </div>
-
-            <h3>KIRR Market</h3>
-
-            <p>
-              Experiencia de comercio electrónico enfocada
-              en la presentación de productos y facilidad de compra.
-            </p>
-
-            <div class="project-technologies">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noopener noreferrer">
-                Ver proyecto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-
-              <a href="#" target="_blank" rel="noopener noreferrer">
-                Código fuente <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-
-          </div>
-        </article>
 
       </div>
 
@@ -498,9 +398,9 @@
     <section class="section experience-section" id="experience">
 
       <div class="section-heading reveal">
-        <span class="section-index">04 / EXPERIENCIAS</span>
-        <h2>Mi recorrido <span>profesional.</span></h2>
-        <p>Experiencia y formación en constante evolución.</p>
+        <span class="section-index">FORMACIÓN</span>
+        <h2>Mi formación en <span>informática.</span></h2>
+        <p>Estudios y cursos relacionados con informática.</p>
       </div>
 
 
@@ -510,25 +410,22 @@
 
           <div class="timeline-marker"></div>
 
-          <div class="timeline-date">2026 - PRESENTE</div>
+          <div class="timeline-date">EN CURSO</div>
 
           <div class="timeline-content">
-            <span class="experience-type">01 / DESARROLLO</span>
+            <span class="experience-type">EDUCACIÓN SECUNDARIA</span>
 
-            <h3>DESARROLLADOR FRONTEND</h3>
+            <h3>Estudiante de término</h3>
 
-            <h4>Desarrollo independiente</h4>
+            <h4>Politécnico Profesor Víctor Pascual Agüero</h4>
 
             <p>
-              Desarrollo de proyectos web, construcción de
-              interfaces responsivas y aplicación de buenas
-              prácticas de programación.
+              Área de Informática y Manejo de Equipos Informáticos.
             </p>
 
             <div class="skill-tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
+              <span>Informática</span>
+              <span>Manejo de equipos informáticos</span>
             </div>
           </div>
 
@@ -539,37 +436,23 @@
 
           <div class="timeline-marker"></div>
 
-          <div class="timeline-date">2025 - PRESENTE</div>
+          <div class="timeline-date">COMPLETADO</div>
 
           <div class="timeline-content">
-            <span class="experience-type">02 / FORMACIÓN</span>
+            <span class="experience-type">CURSO</span>
 
-            <h3>Desarrollador en formación</h3>
+            <h3>Informática básica</h3>
 
-            <h4>Aprendizaje y proyectos personales</h4>
+            <h4>INFOTEP</h4>
 
             <p>
-              Formación en programación, fundamentos de
-              desarrollo web, lógica computacional y
-              diseño de experiencias digitales.
+              Curso de informática básica completado.
             </p>
-
-            <div class="skill-tags">
-              <span>Programación</span>
-              <span>Diseño web</span>
-              <span>POO</span>
-            </div>
           </div>
 
         </article>
 
       </div>
-
-      <p class="experience-note">
-        <i class="fa-solid fa-circle-info"></i>
-        Experiencia ilustrativa. Personaliza los periodos y
-        responsabilidades según tu trayectoria real.
-      </p>
 
     </section>
 
@@ -578,9 +461,12 @@
     <section class="section contact-section" id="contact">
 
       <div class="section-heading reveal">
-        <span class="section-index">05 / CONTACTOS</span>
-        <h2>Construyamos algo <span>interesante.</span></h2>
-        <p>¿Tienes una idea o proyecto? Hablemos.</p>
+        <span class="section-index">CONTACTO</span>
+          <h2>
+            Las buenas ideas comienzan con
+            <span class="gradient-text">una conversación.</span>
+          </h2>
+        <p>Para comunicarte conmigo, deja un mensaje en el formulario.</p>
       </div>
 
 
@@ -588,18 +474,9 @@
 
         <div class="contact-information reveal">
 
-          <span class="small-label">INICIEMOS UNA CONVERSACIÓN</span>
-
-          <h3>
-            Las buenas ideas comienzan con
-            <span class="gradient-text">una conversación.</span>
-          </h3>
-
-          <p>
-            Estoy abierto a conocer nuevas propuestas,
+          <span>Estoy abierto a conocer nuevas propuestas,
             colaborar en proyectos y conectar con
-            personas del mundo tecnológico.
-          </p>
+            personas del mundo tecnológico.</span>
 
           <div class="contact-detail">
             <span class="contact-icon">
@@ -608,15 +485,14 @@
 
             <div>
               <small>GMAIL</small>
-              <a href="mailto:tuGmail@ejemplo.com">
-                tuemail@ejemplo.com
+              <a href="mailto:keuryrosariobusiness@gmail.com">
+                keuryrosariobusiness@gmail.com
               </a>
             </div>
           </div>
 
-
           <div class="social-links">
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <a href="https://github.com/KR3UROSS" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <i class="fa-brands fa-github"></i>
             </a>
 
@@ -636,10 +512,6 @@
 
           <div class="form-header">
             <span>FORMULARIO DE CONTACTO</span>
-            <span class="form-status">
-              <span class="status-dot"></span>
-              DISPONIBLE
-            </span>
           </div>
 
 
@@ -691,9 +563,9 @@
     <div class="footer-top">
 
       <a href="#home" class="logo footer-logo">
-        KR<span>.</span>
+        KIRR
       </a>
-      <p>Construyendo experiencias digitales con intención.</p>
+      <p>Portafolio personal de KR3UROSS.</p>
 
       <a href="#home" class="back-to-top">
         VOLVER ARRIBA <i class="fa-solid fa-arrow-up"></i>
@@ -702,8 +574,8 @@
     </div>
 
     <div class="footer-bottom">
-      <span>© 2026 KEURY ROSARIO. TODOS LOS DERECHOS RESERVADOS.</span>
-      <span>HECHO CON IMPACIENCIA Y UN POCO DE IA.</span>
+      <span>© 2026 KR3UROSS. TODOS LOS DERECHOS RESERVADOS.</span>
+      <span>ESTUDIANTE DE INFORMÁTICA · SANTO DOMINGO, REPÚBLICA DOMINICANA.</span>
     </div>
 
   </footer>
@@ -711,6 +583,13 @@
 
   <!-- JavaScript -->
   <script src="js/main.js"></script>
+  <script src="js/specular-button.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/mobile-menu.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/reveal-animations.js"></script>
+  <script src="js/contact-form.js"></script>
 
 </body>
 

@@ -1,0 +1,129 @@
+/* =========================================
+  02. RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg-body);
+  color: var(--text-primary);
+  line-height: 1.7;
+  overflow-x: hidden;
+  min-width: 320px;
+}
+
+body::selection {
+  background: var(--primary-color);
+  color: var(--bg-body);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+.section {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 120px 30px;
+}
+
+.gradient-text {
+  background: linear-gradient(110deg,
+      var(--text-primary),
+      var(--primary-color),
+      var(--accent-color));
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.small-label,
+.section-index {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  color: var(--primary-color);
+}
+
+
+/* =========================================
+  03. FONDO GLOBAL
+========================================= */
+
+.background-grid {
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  pointer-events: none;
+  animation: grid-drift 80s linear infinite;
+
+  background-image:
+    linear-gradient(rgba(130, 155, 181, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(130, 155, 181, 0.035) 1px, transparent 1px);
+
+  background-size: 65px 65px;
+
+  mask-image: linear-gradient(to bottom,
+      black 0%,
+      transparent 90%);
+}
+
+.ambient-light {
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(130px);
+  pointer-events: none;
+  z-index: -2;
+  opacity: 0.09;
+  will-change: transform;
+}
+
+.ambient-light-one {
+  background: #829BB5;
+  top: -250px;
+  right: -200px;
+  animation: ambient-drift-one 24s ease-in-out infinite alternate;
+}
+
+.ambient-light-two {
+  background: #8DAA9D;
+  bottom: -300px;
+  left: -250px;
+  animation: ambient-drift-two 29s ease-in-out infinite alternate;
+}
+
+

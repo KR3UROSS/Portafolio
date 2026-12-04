@@ -1,0 +1,85 @@
+/* =========================================
+  15. SCROLL REVEAL
+========================================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================================
+  16. ANIMATIONS
+========================================= */
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes scrollMove {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+@keyframes grid-drift {
+  to {
+    background-position: 65px 65px;
+  }
+}
+
+@keyframes ambient-drift-one {
+  from {
+    opacity: 0.07;
+    transform: translate3d(0, 0, 0) scale(0.92);
+  }
+
+  to {
+    opacity: 0.14;
+    transform: translate3d(-55px, 40px, 0) scale(1.08);
+  }
+}
+
+@keyframes ambient-drift-two {
+  from {
+    opacity: 0.06;
+    transform: translate3d(0, 0, 0) scale(1.08);
+  }
+
+  to {
+    opacity: 0.13;
+    transform: translate3d(45px, -35px, 0) scale(0.94);
+  }
+}
+
+@keyframes hero-visual-float {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(0, -12px, 0);
+  }
+}
+
+

@@ -1,0 +1,302 @@
+/* =========================================
+  01. CONFIGURACIÓN GENERAL
+========================================= */
+
+:root {
+  --primary-color: #829BB5;
+  --primary-hover: #A2B5C8;
+  --accent-color: #8DAA9D;
+  --secondary-color: #667789;
+
+  --bg-body: #0B0F14;
+  --bg-surface: #111821;
+  --bg-secondary: #17212B;
+  --bg-elevated: #1C2732;
+
+  --text-primary: #E8EDF2;
+  --text-secondary: #A4B0BC;
+  --text-muted: #74818E;
+
+  --border-color: #263442;
+  --border-highlight: #40566B;
+
+  --shadow-color: rgba(0, 0, 0, 0.35);
+  --glow-color: rgba(130, 155, 181, 0.16);
+
+  --border-radius-sm: 6px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 18px;
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+
+  --font-main: 'Inter', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --container-width: 1180px;
+}
+
+
+/* =========================================
+  THEME SYSTEM
+========================================= */
+
+/* LIGHT THEME */
+
+html[data-theme="light"] {
+
+  --primary-color: #607D98;
+  --primary-hover: #496984;
+  --accent-color: #668D7D;
+  --secondary-color: #71869A;
+
+  --bg-body: #F1F4F7;
+  --bg-surface: #FFFFFF;
+  --bg-secondary: #E8EDF2;
+  --bg-elevated: #DCE4EC;
+
+  --text-primary: #17212B;
+  --text-secondary: #536273;
+  --text-muted: #788797;
+
+  --border-color: #D5DEE7;
+  --border-highlight: #AEBECD;
+
+  --shadow-color: rgba(29, 45, 61, 0.09);
+  --glow-color: rgba(96, 125, 152, 0.15);
+}
+
+
+/* =========================================
+  GLOBAL THEME TRANSITIONS
+========================================= */
+
+body,
+.navbar,
+.nav-links,
+.nav-cta,
+.theme-toggle,
+.audio-toggle,
+.skill-card,
+.project-card,
+.project-content,
+.info-card,
+.contact-form,
+.form-group input,
+.form-group textarea,
+.contact-icon,
+.social-links a,
+.button-outline,
+.footer {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+/* =========================================
+  NAVBAR THEME
+========================================= */
+
+.navbar {
+  background: rgba(11, 15, 20, 0.82);
+}
+
+html[data-theme="light"] .navbar {
+  background: rgba(241, 244, 247, 0.88);
+}
+
+html[data-theme="light"] .nav-links {
+  background: rgba(241, 244, 247, 0.98);
+}
+
+
+/* =========================================
+  THEME TOGGLE BUTTON
+========================================= */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.theme-toggle {
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
+  position: relative;
+
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+
+  color: var(--primary-color);
+  font-size: 0.95rem;
+
+  cursor: pointer;
+  overflow: hidden;
+
+  transition: var(--transition-normal);
+}
+
+.theme-toggle:hover {
+  background: var(--bg-elevated);
+  border-color: var(--primary-color);
+  transform: rotate(12deg);
+}
+
+.audio-toggle {
+  color: var(--text-secondary);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.audio-toggle[aria-pressed="true"] {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.audio-toggle:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.theme-toggle i {
+  position: absolute;
+  transition:
+    opacity 0.25s ease,
+    transform 0.35s ease;
+}
+
+/* Dark mode: mostrar el sol */
+
+.theme-icon-light {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+.theme-icon-dark {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.5);
+}
+
+/* Light mode: mostrar la luna */
+
+html[data-theme="light"] .theme-icon-light {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.5);
+}
+
+html[data-theme="light"] .theme-icon-dark {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+
+/* =========================================
+  LIGHT MODE DETAILS
+========================================= */
+
+/* Background */
+
+html[data-theme="light"] .background-grid {
+  background-image:
+    linear-gradient(rgba(96, 125, 152, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(96, 125, 152, 0.07) 1px, transparent 1px);
+}
+
+html[data-theme="light"] .ambient-light {
+  opacity: 0.13;
+}
+
+
+/* Hero */
+
+html[data-theme="light"] .orbit-core {
+  background: radial-gradient(circle,
+      #FFFFFF,
+      #E8EDF2);
+}
+
+html[data-theme="light"] .orbit {
+  border-color: rgba(96, 125, 152, 0.30);
+}
+
+html[data-theme="light"] .orbit-three {
+  border-color: rgba(96, 125, 152, 0.16);
+}
+
+html[data-theme="light"] .orbit-core {
+  box-shadow:
+    0 0 50px rgba(96, 125, 152, 0.12),
+    inset 0 0 30px rgba(96, 125, 152, 0.08);
+}
+
+
+/* Project images */
+
+html[data-theme="light"] .project-image::after {
+  background: linear-gradient(to top,
+      rgba(23, 33, 43, 0.55),
+      transparent 60%);
+}
+
+html[data-theme="light"] .project-category {
+  background: rgba(241, 244, 247, 0.93);
+  color: #17212B;
+}
+
+
+/* Contact form */
+
+html[data-theme="light"] .contact-form {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+html[data-theme="light"] .form-group input,
+html[data-theme="light"] .form-group textarea {
+  background: #F1F4F7;
+}
+
+html[data-theme="light"] .form-group input:focus,
+html[data-theme="light"] .form-group textarea:focus {
+  background: #FFFFFF;
+}
+
+
+/* Responsive navigation */
+
+@media (max-width: 760px) {
+
+  .nav-actions {
+    margin-left: auto;
+    margin-right: 18px;
+  }
+
+  .nav-container {
+    justify-content: flex-start;
+  }
+
+  .menu-toggle {
+    order: initial;
+  }
+
+  html[data-theme="light"] .nav-links {
+    background: rgba(241, 244, 247, 0.98);
+    box-shadow: 0 15px 25px rgba(29, 45, 61, 0.08);
+  }
+
+}
+
+
+

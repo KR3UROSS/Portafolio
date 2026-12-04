@@ -1,0 +1,264 @@
+/* =========================================
+  12. CONTACT
+========================================= */
+
+.contact-section {
+  border-top: 1px solid var(--border-color);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 75px;
+  align-items: start;
+}
+
+.contact-information h3 {
+  max-width: 430px;
+  font-size: 2rem;
+  line-height: 1.35;
+  letter-spacing: -1px;
+  margin: 20px 0;
+}
+
+.contact-information>p {
+  max-width: 430px;
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 35px;
+}
+
+.contact-icon {
+  width: 45px;
+  height: 45px;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+
+  color: var(--primary-color);
+  transition: transform var(--transition-normal), border-color var(--transition-normal);
+}
+
+.contact-detail:hover .contact-icon {
+  border-color: var(--primary-color);
+  transform: scale(1.08);
+}
+
+.contact-detail div {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-detail small {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+.contact-detail a {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.social-links a {
+  width: 40px;
+  height: 40px;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+
+  color: var(--text-secondary);
+  transition: var(--transition-normal);
+}
+
+.social-links a:hover {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+  transform: translateY(-4px);
+}
+
+
+/* =========================================
+  13. CONTACT FORM
+========================================= */
+
+.contact-form {
+  padding: 32px;
+  background: rgba(17, 24, 33, 0.85);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-bottom: 23px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--border-color);
+
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+.form-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent-color);
+}
+
+.form-status .status-dot {
+  width: 6px;
+  height: 6px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 9px;
+
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 15px;
+
+  background: var(--bg-body);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+
+  outline: none;
+  color: var(--text-primary);
+  font-size: 0.82rem;
+
+  transition: var(--transition-normal);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px var(--glow-color);
+}
+
+.form-group input:hover:not(:focus),
+.form-group textarea:hover:not(:focus) {
+  border-color: var(--border-highlight);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.form-group input.invalid,
+.form-group textarea.invalid {
+  border-color: #BA7777;
+}
+
+.field-error {
+  display: block;
+  min-height: 16px;
+  margin-top: 5px;
+  font-size: 0.68rem;
+  color: #D99A9A;
+}
+
+.submit-button {
+  width: 100%;
+  border: 0;
+}
+
+.form-feedback {
+  margin-top: 16px;
+  font-size: 0.78rem;
+  color: var(--accent-color);
+}
+
+.form-feedback.error {
+  color: #D99A9A;
+}
+
+.form-disclaimer {
+  margin-top: 18px;
+  color: var(--text-muted);
+  font-size: 0.66rem;
+  text-align: center;
+}
+
+
+/* Notificación del formulario */
+.form-feedback {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 15px 18px;
+    border: 1px solid var(--accent-color);
+    border-radius: 8px;
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    animation: feedbackAppear 0.35s ease;
+}
+
+.form-feedback i {
+    color: var(--accent-color);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.form-feedback[hidden] {
+    display: none;
+}
+
+@keyframes feedbackAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+

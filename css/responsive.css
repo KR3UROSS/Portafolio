@@ -1,0 +1,296 @@
+/* =========================================
+  17. RESPONSIVE: TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .nav-links {
+    gap: 17px;
+  }
+
+  .nav-link {
+    font-size: 0.72rem;
+  }
+
+  .audio-toggle {
+    width: 42px;
+    padding: 0;
+  }
+
+  .audio-toggle-label {
+    display: none;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+
+  .hero-name {
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+  }
+
+  .orbital-system {
+    transform: scale(0.85);
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    gap: 40px;
+  }
+
+}
+
+
+/* =========================================
+  18. RESPONSIVE: MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+
+  .section {
+    padding: 90px 22px;
+  }
+
+  .nav-container {
+    min-height: 72px;
+    padding: 0 22px;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 3;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+
+    padding: 25px 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 23px;
+
+    background: rgba(11, 15, 20, 0.98);
+    border-bottom: 1px solid var(--border-color);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+
+    transition: var(--transition-normal);
+  }
+
+  .nav-links.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-link {
+    font-size: 0.85rem;
+  }
+
+
+  /* Hero */
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 135px;
+    padding-bottom: 100px;
+  }
+
+  .hero-name {
+    font-size: clamp(2.4rem, 11vw, 4rem);
+  }
+
+  .hero-role {
+    font-size: 0.75rem;
+    letter-spacing: 2.5px;
+  }
+
+  .hero-description {
+    font-size: 0.87rem;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+    margin-top: 30px;
+  }
+
+  .orbital-system {
+    transform: scale(0.8);
+  }
+
+  .scroll-indicator {
+    left: 22px;
+    bottom: 25px;
+  }
+
+
+  /* About */
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-main h3 {
+    font-size: 2.2rem;
+  }
+
+  .about-footer {
+    justify-content: flex-start;
+    gap: 18px 30px;
+  }
+
+
+  /* Skills */
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  /* Projects */
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-image {
+    height: 240px;
+  }
+
+  .project-content>p {
+    min-height: auto;
+  }
+
+
+  /* Experience */
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+
+  /* Contact */
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-form {
+    padding: 24px 18px;
+  }
+
+
+  /* Footer */
+
+  .footer-top {
+    flex-wrap: wrap;
+  }
+
+  .footer-top>p {
+    width: 100%;
+    order: 3;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    line-height: 1.8;
+  }
+
+}
+
+
+/* =========================================
+  19. SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+  .hero-name {
+    font-size: clamp(2rem, 10vw, 2.7rem);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 330px;
+  }
+
+  .orbital-system {
+    transform: scale(0.68);
+  }
+
+  .visual-label-top {
+    right: 0;
+  }
+
+  .visual-coordinates {
+    right: 0;
+    font-size: 0.48rem;
+  }
+
+  .section-heading h2 {
+    font-size: 2rem;
+  }
+
+  .skill-card {
+    padding: 23px;
+  }
+
+}
+
+
+/* =========================================
+  20. ACCESIBILIDAD
+========================================= */
+
+:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-visual,
+  .orbit-two,
+  .orbit-three {
+    animation: none;
+  }
+
+}

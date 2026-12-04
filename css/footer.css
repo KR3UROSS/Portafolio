@@ -1,0 +1,55 @@
+/* =========================================
+  14. FOOTER
+========================================= */
+
+.footer {
+  max-width: 1180px;
+  margin: auto;
+  padding: 35px 30px 25px;
+
+  border-top: 1px solid var(--border-color);
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 30px;
+}
+
+.footer-top>p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.back-to-top {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+  transition: var(--transition-fast);
+}
+
+.back-to-top:hover {
+  color: var(--primary-color);
+}
+
+.back-to-top i {
+  margin-left: 8px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+
+  font-family: var(--font-mono);
+  font-size: 0.57rem;
+  letter-spacing: 0.7px;
+  color: var(--text-muted);
+}
+
+
